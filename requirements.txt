@@ -1,0 +1,9 @@
+openai
+fastapi
+uvicorn
+chromadb
+python-frontmatter
+pydantic
+python-dotenv
+pytest
+httpx
