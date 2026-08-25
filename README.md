@@ -527,7 +527,7 @@ The recorded 2–4 minute demonstration covers the required customer scenarios:
 
 ### Video demonstration
 
-[Watch the Aster & Row AI Support Agent Demo](PASTE_VIDEO_LINK_HERE)
+[Watch the Aster & Row AI Support Agent Demo](https://drive.google.com/file/d/1mhh2zijxXlmh8u75ThP3lgDM6DGBzwG6/view?usp=sharing)
 
 ## 10. Submission
 
@@ -536,4 +536,5 @@ Repository:
 https://github.com/Sanikalad/aster-row-ai-support-agent_sanika_cometchat
 
 The repository contains the application source code, tests, evaluation suite, setup documentation, configuration template, and implementation notes required by the assignment.
+
 
